@@ -14,7 +14,9 @@ cat file
 ````
 
 # search for flag in file with egrep
+```
 egrep "picoCTF" file
+```
 
 
 
